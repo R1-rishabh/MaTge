@@ -1,0 +1,118 @@
+.footer {
+    background: #0f1a2b;
+    color: #cfd6e1;
+    padding: 50px 60px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Brand Section */
+.footer-brand .logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    background: #f25511;
+    color: #fff;
+    padding: 8px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.footer-brand p {
+    margin: 15px 0;
+    max-width: 250px;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 12px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* Footer Section */
+.footer-section h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #cfd6e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #f25511;
+}
+
+/* Contact List */
+.contact-list li {
+    margin-bottom: 10px;
+    color: #cfd6e1;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #233044;
+    margin-top: 40px;
+    padding-top: 15px;
+    color: #9aa3b2;
+}
+
+/* ------------------------------ */
+/* RESPONSIVE CSS */
+/* ------------------------------ */
+
+/* Tablet Screens */
+@media (max-width: 992px) {
+    .footer-container {
+        justify-content: space-around;
+        text-align: center;
+    }
+
+    .footer-brand {
+        width: 100%;
+    }
+
+    .footer-section {
+        width: 45%;
+    }
+}
+
+/* Mobile Screens */
+@media (max-width: 576px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-section,
+    .footer-brand {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 40px 25px;
+    }
+}

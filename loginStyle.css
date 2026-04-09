@@ -1,0 +1,235 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* LEFT IMAGE PANEL */
+.left-box {
+    width: 50%;
+    background-image: url("images/2.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    
+}
+
+/* LEFT TEXT */
+.text-box {
+    position: absolute;
+    top: 20%;
+    left: 8%;
+    width: 70%;
+    color: white;
+}
+
+.text-box h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.text-box p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.text-box ul li {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+/* RIGHT SIDE FORM */
+.right-box {
+    width: 50%;
+    padding: 60px 80px;
+}
+
+/* Back button */
+.back-btn {
+    color: black;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 20px;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+
+/* BRAND LOGO + NAME */
+.brand-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 26px;
+    font-weight: 600;
+    color: #f25511;
+}
+
+/* Titles */
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: black;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* FORM */
+form label {
+    color:black;
+    font-weight: 400;
+    margin-bottom: 5px;
+    display: block;
+}
+
+form input {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 17px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Remember + Forgot */
+.remember-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.remember-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1;
+
+    /* FIXED: Checkbox vertical alignment */
+    /*transform: translateY(2px);*/
+}
+.remember-wrap input[type="checkbox"] {
+    width: 16px;          /* NEW */
+    height: 16px;         /* NEW */
+    margin: 0;            /* NEW */
+    transform: translateY(1px);  /* NEW — perfect vertical alignment */
+}
+
+.forgot {
+    color: #f25511;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* SIGN IN BUTTON */
+.signin-btn {
+    width: 40%;
+    padding: 14px;
+    background: #f25511;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.divider {
+    text-align: center;
+    color: #777;
+    margin: 7px 3px;
+}
+
+/* SOCIAL BUTTONS */
+.social-login {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.google-btn,
+.fb-btn {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.icon {
+    width: 18px;
+}
+
+/* Bottom Sign Up */
+.signup-text {
+    text-align: center;
+    color: #555;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.signup-text a {
+    color: #f25511;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left-box {
+        width: 100%;
+        height: 300px;
+    }
+
+    .right-box {
+        width: 100%;
+        padding: 40px;
+    }
+}

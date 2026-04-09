@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Logo/Screenshot 2025-11-29 133236.png">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="product1.css">
+    <title>Products - MatGet</title>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo">
+      <img src="Logo/ChatGPT Image Sep 24, 2025, 06_47_12 AM.png" alt="logo">
+      <span>MatGet</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">Categories</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="right-section">
+      <div class="auth-buttons">
+        <a href="login.html" class="login-btn">Login</a>
+        <a href="signup.html" class="signup-btn">Sign Up</a>
+      </div>
+      <div class="cart">
+        <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="cart">
+        <span class="cart-count">0</span>
+      </div>
+    </div>
+  </div>
+  
+  <div class="main-container">
+    <aside class="sidebar" id="sidebar">
+      <h3 class="sidebar-title">
+        <span class="filter-icon">⌦</span> Categories
+      </h3>
+
+      <ul class="category-list" id="categoryList">
+        <li class="category-item active" data-category="all">All Products</li>
+        <li class="category-item" data-category="cement">Cement & Concrete</li>
+        <li class="category-item" data-category="steel">Steel & Metal</li>
+        <li class="category-item" data-category="bricks">Bricks & Blocks</li>
+        <li class="category-item" data-category="sand">Sand & Aggregates</li>
+        <li class="category-item" data-category="paint">Paint & Coatings</li>
+        <li class="category-item" data-category="plumbing">Plumbing</li>
+        <li class="category-item" data-category="electrical">Electrical</li>
+        <li class="category-item" data-category="tiles">Tiles & Flooring</li>
+        <li class="category-item" data-category="tools">Tools & Equipment</li>
+        <li class="category-item" data-category="safety">Safety Equipment</li>
+      </ul>
+    </aside>
+    <section class="content">
+      <div class="top-controls">
+        <div class="left-controls">
+          <button class="mobile-filter-btn" id="mobileFilterBtn">Filters</button>
+
+          <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="Search products..." />
+            <button id="clearSearch" class="clear-btn" title="Clear">✕</button>
+          </div>
+        </div>
+        <div class="right-controls">
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="popular">Most Popular</option>
+            <option value="price_low">Price: Low → High</option>
+            <option value="price_high">Price: High → Low</option>
+          </select>
+          <div class="view-toggle" role="group" aria-label="Toggle view">
+            <button id="gridViewBtn" class="active" title="Grid">▦</button>
+            <button id="listViewBtn" title="List">≡</button>
+          </div>
+        </div>
+      </div>
+      <h2 class="result-text" id="resultText">Showing 36 products</h2>
+      <div id="productGrid" class="product-grid grid-view">
+        <article class="product-card" data-title="cement" data-category="tools" data-price="5999.00">
+          <div class="status-tag">In Stock</div>
+          <img src="images/set-architect-tools.jpg" class="product-img" alt="Professional Tool Set">
+          <div class="product-info">
+            <p class="category">Tools & Equipment</p>
+            <h3 class="title">Professional Tool Set – 120 Pieces</h3>
+            <p class="desc">Complete tool set for construction professionals</p>
+            <div class="meta-row">
+            <p class="price" data-price-text>₹5999.00</p>
+              <button class="add-btn">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-title="Safety Helmet" data-category="safety" data-price="3499.00">
+          <div class="status-tag">In Stock</div>
+          <img src="images/scene-construction-site-with-equipment.jpg" class="product-img" alt="Safety Helmet">
+          <div class="product-info">
+            <p class="category">Safety Equipment</p>
+            <h3 class="title">Safety Helmet – Pack of 5</h3>
+            <p class="desc">Industrial-grade helmet with adjustable strap</p>
+            <div class="meta-row">
+              <p class="price" data-price-text>₹3499.00</p>
+              <button class="add-btn">Add</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-title="Sand" data-category="sand" data-price="25.00">
+          <div class="status-tag">In Stock</div>
+          <img src="images/brown-sand-falling-black-wall.jpg" class="product-img" alt="Sand">
+          <div class="product-info">
+            <p class="category">Sand</p>
+            <h3 class="title">Sand – 50kg Bag</h3>
+            <p class="desc">High-quality construction sand</p>
+            <div class="meta-row">
+              <p class="price" data-price-text>₹149.00</p>
+              <button class="add-btn">Add</button>
+            </div>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+  </div>
+  
+
+<script src="product.js"></script>
+</body>
+</html>
